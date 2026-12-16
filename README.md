@@ -48,7 +48,7 @@ One Excel sheet with 31 columns, including:
 - fund source, lead applicant, program stage fit, geographic region and country
 - clickable link and notes
 
-![Sample workbook](sample_workbook.webp)
+![Sample workbook](sample_workbook.webp) [Sample_Grants_Workbook.xlsx](Sample_Grants_Workbook.xlsx)
 
 Please see `sample_workbook.webp` above for the layout, and `Sample_Grants_Workbook.xlsx` for the full 150-row example. It is an anonymized output from a real past run, with the company name and identifying details removed.
 
